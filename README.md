@@ -1,21 +1,17 @@
 ### Jane Li / Dadoudouoo
 
 ```
-   ▲ ▲ 
-(( ·ᴥ· )) 
+   ▲ ▲
+(( ·ᴥ· ))
   ) ~ ( 
   ~ww~
-  ```
+```
 
-I build tools for the things I actually care about —
-reading novels, translating, not dying at the gym.
+I build tools for reading, translating, and everyday curiosities.
 
 ---
 
-| project | |
-|---|---|
-| [Transoria](https://github.com/oodadoudou/Transoria) | AI novel translation desktop app — glossary, proofreading, EPUB/TXT · Python + React |
-| [AI translate extension](https://github.com/oodadoudou/AI-translate-extension) | Chrome inline translator, any OpenAI-compatible API · JS |
+[Transoria](https://github.com/oodadoudou/Transoria) — AI tools for novel translation, glossaries, and proofreading.
 
 ---
 
@@ -23,4 +19,4 @@ reading novels, translating, not dying at the gym.
 
 watercolor · pixel art · souls-like games · manga
 
-[portfolio](https://janeli.vercel.app) · [email](mailto:jushuanghui.li@outlook.com) 
+[portfolio](https://janeli.vercel.app) · [email](mailto:jushuanghui.li@outlook.com)
